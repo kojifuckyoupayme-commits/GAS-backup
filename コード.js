@@ -504,3 +504,4 @@ function isAnswerCorrect_(reply, correct) {
 
   return false;
 }
+// Git練習用の変更
